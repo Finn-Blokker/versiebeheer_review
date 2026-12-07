@@ -5,8 +5,7 @@ class Klant:                                 #class
       self.telnr = telnr
 
    def check_telnr(self):
-      telnr_string = str(self.telnr)
-      if len(telnr_string) == 10:
+      if len(telnr) == 10:
          self.klantenlijst()
       else:
          print("dit is geen geldig telefoonnummer")
